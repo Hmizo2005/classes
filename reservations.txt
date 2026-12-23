@@ -1,0 +1,2 @@
+Salle A | 09:00-10:00 | Libre
+Salle B | 10:00-11:00 | Libre
