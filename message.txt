@@ -1,1 +1,1 @@
-Votre reservation est confirmee.
+Votre reservation est confirmee par e-mail.
