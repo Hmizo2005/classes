@@ -1,7 +1,0 @@
-* 42d883d (origin/feature/annulation, feature/annulation) Finaliser la phrase d'annulation et joindre l'historique
-| *   2e57ece (HEAD -> main, origin/main) Fusionner la fonctionnalite d'annulation apres revue
-| |\
-| |/
-|/
-* c6834f9 Preciser les utilisateurs pouvant annuler
-* fa04c1c Decrire l'annulation
